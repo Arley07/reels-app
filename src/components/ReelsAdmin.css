@@ -1,0 +1,190 @@
+.admin-reels-wrapper {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Formularios y controles */
+.admin-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.admin-form input[type="text"], .edit-input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  transition: border-color 0.3s;
+}
+
+.edit-input {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.3rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.9rem;
+  border-color: #bbb;
+}
+
+.edit-input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.admin-form label {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Botones */
+.admin-form .add-btn {
+  padding: 0.5rem 1rem;
+  background-color: #db0e0e;
+  border: none;
+  color: white;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.admin-form .add-btn:hover {
+  background-color: #940707;
+}
+
+.admin-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.admin-buttons button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.25rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.admin-buttons button:hover {
+  color: #007bff;
+}
+
+.save-btn, .cancel-btn {
+  color: white;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.2rem;
+  margin-right: 0.5rem;
+  transition: background-color 0.3s;
+}
+
+.save-btn {
+  background-color: #007bff;
+}
+
+.save-btn:hover {
+  background-color: #0056b3;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+}
+
+.cancel-btn:hover {
+  background-color: #545b62;
+}
+
+/* Tabla de administración */
+.admin-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.admin-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.25rem;
+}
+
+.admin-row.disabled {
+  opacity: 0.5;
+}
+
+.admin-index {
+  width: 40px;
+  font-weight: bold;
+}
+
+.admin-title {
+  flex: 1;
+  margin-left: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Grid de videos */
+.videos-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.video-card {
+  position: relative;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.video-title {
+  padding: 0.5rem;
+  text-align: center;
+  font-weight: 500;
+  background-color: #f1f1f1;
+}
+
+/* Botones del modal */
+.modal-confirm, .modal-cancel {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.modal-confirm {
+  background-color: #28a745;
+  color: white;
+}
+
+.modal-cancel {
+  background-color: #dc3545;
+  color: white;
+}
+
+.modal-confirm:hover {
+  background-color: #218838;
+}
+
+.modal-cancel:hover {
+  background-color: #c82333;
+}

@@ -1,70 +1,52 @@
-# Getting Started with Create React App
+# Reels App (React Frontend)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplicación web en React para mostrar y administrar videos tipo "reels" institucionales.
 
-## Available Scripts
+## Funcionalidad
 
-In the project directory, you can run:
+- **Visualización de reels:**  
+  Muestra hasta 5 videos destacados, obtenidos desde la API.
+- **Reproducción controlada:**  
+  Solo un video se reproduce a la vez; al seleccionar otro, se pausa el anterior.
+- **Integración con YouTube:**  
+  Usa el API de YouTube para controlar la reproducción.
+- **Vista de administración:**  
+  Permite agregar, editar, eliminar, activar/desactivar y reordenar videos.
 
-### `npm start`
+## Estructura
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- `src/components/ReelsPlayer.jsx`:  
+  Componente principal para mostrar los reels y controlar la reproducción.
+- `src/components/ReelsAdmin.jsx`:  
+  Panel de administración para gestionar los videos.
+- `public/index.html`:  
+  Punto de entrada de la app.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Instalación
 
-### `npm test`
+1. Instala dependencias:
+   ```bash
+   npm install
+   ```
+2. Inicia la app:
+   ```bash
+   npm start
+   ```
+3. Accede en `http://localhost:3000`.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Configuración
 
-### `npm run build`
+- La app consume la API en `http://localhost:8000/api/reels`.
+- Asegúrate de que el backend esté corriendo antes de iniciar el frontend.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Requisitos
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Node.js >= 16
+- npm >= 8
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Notas
 
-### `npm run eject`
+- Los mensajes de consola relacionados con YouTube y CORS son normales en desarrollo y no afectan la funcionalidad.
+- Para producción, puedes ajustar las URLs y variables de entorno según tu servidor.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
